@@ -13,20 +13,46 @@
 
 ---
 
-### 🛠️ What I work with
+### 🧭 What I focus on
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,redux,vite,nodejs,express,postgres,redis,docker&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,redux,vite,nodejs,express,postgres,redis,docker&theme=dark" alt="TypeScript, React, Next.js, Redux, Vite, Node.js, Express, PostgreSQL, Redis, Docker" />
-  </picture>
-</p>
-
-<p align="center">Also: Stripe (payments and webhooks), Tailwind CSS, Material UI, Git</p>
+- **Server-side correctness:** prices, scores and state changes are decided by the API, never trusted from the browser.
+- **Multi-step flows as state machines:** explicit states and transitions, each one tested.
+- **Payments that survive retries:** idempotent webhook handling, so a duplicate event never charges or credits twice.
+- **Small, reviewed changes:** typed end to end, tested, and shipped through CI.
 
 ---
 
-### 🚀 Featured projects
+### 🛠️ What I work with
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js&theme=dark" height="32" alt="" /> TypeScript, JavaScript |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite&theme=dark" height="32" alt="" /> React, Next.js, Redux Toolkit, Vite, Tailwind CSS, Material UI |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="32" alt="" /> Node.js, Express, Socket.IO, REST APIs, Stripe |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" height="32" alt="" /> PostgreSQL, Redis |
+| **Tooling** | <img src="https://skillicons.dev/icons?i=docker,git,githubactions&theme=dark" height="32" alt="" /> Docker, Git, GitHub Actions, Vitest |
+
+---
+
+### 🚧 Building now
+
+<table>
+  <tr>
+    <td>
+      <h4><a href="https://github.com/karan2oo3/quizify-v2">Quizify v2</a></h4>
+      <p>A TypeScript rebuild of Quizify where the server scores every answer and a Redis sorted set ranks players on a live leaderboard.</p>
+      <p><b>Stack:</b> Express 5, PostgreSQL, Redis, Socket.IO, React 18, Vitest, Docker Compose, GitHub Actions</p>
+      <p>
+        ✅ Monorepo, health checks and CI against real Postgres and Redis<br />
+        ⬜ Accounts with httpOnly JWT cookies<br />
+        ⬜ Server-scored quizzes from Open Trivia DB<br />
+        ⬜ Live leaderboard over WebSockets, then deploy
+      </p>
+    </td>
+  </tr>
+</table>
+
+### 📦 Earlier work
 
 <table>
   <tr>
@@ -37,7 +63,7 @@
       <h4><a href="https://github.com/karan2oo3/quizify">Quizify</a> <sub>v1 · 2024</sub></h4>
       <p>Quiz app with Open Trivia questions, accounts and a points leaderboard.</p>
       <p><b>Stack:</b> React, React Router, Firebase Auth and Realtime Database</p>
-      <p><b>Status:</b> the Firebase database has been deactivated, so the <a href="https://quizify-your-learning.vercel.app/">live site</a> shows only the home page. A TypeScript rebuild with a Node.js, PostgreSQL and Redis backend is in progress.</p>
+      <p><b>Status:</b> the Firebase database has been deactivated, so the <a href="https://quizify-your-learning.vercel.app/">live site</a> shows only the home page. Its known limits (client-side scoring, no tests) are what v2 fixes.</p>
     </td>
   </tr>
   <tr>
