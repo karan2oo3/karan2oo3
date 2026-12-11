@@ -68,13 +68,13 @@
   </tr>
   <tr>
     <td width="45%">
-      <a href="https://github.com/karan2oo3/sorting-algorithms-visualizer"><img src="assets/sorting-visualizer.png" alt="Sorting Algorithms Visualizer running six algorithms side by side" /></a>
+      <a href="https://sorting-algorithms-visualizer-phi.vercel.app"><img src="assets/sorting-visualizer.png" alt="Sorting Algorithms Visualizer running six algorithms side by side" /></a>
     </td>
     <td>
       <h4><a href="https://github.com/karan2oo3/sorting-algorithms-visualizer">Sorting Algorithms Visualizer</a> <sub>2023</sub></h4>
       <p>Steps through Bubble, Selection, Insertion, Heap, Merge and Quick sort, alone or side by side, counting swaps and comparisons.</p>
       <p><b>Stack:</b> React, Vite, zustand, styled-components, Material UI. Algorithms run as async generators so playback can pause and resume.</p>
-      <p><b>Status:</b> code is public. A TypeScript version with tests and a live demo is in progress.</p>
+      <p><b>Status:</b> <a href="https://sorting-algorithms-visualizer-phi.vercel.app">live demo</a>. A TypeScript version with tests is in progress.</p>
     </td>
   </tr>
 </table>
