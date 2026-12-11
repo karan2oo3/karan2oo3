@@ -6,7 +6,7 @@ Full-stack engineer in Bangalore, working with TypeScript, React, Next.js and No
 
 | Project | What it shows | Links |
 | --- | --- | --- |
-| Quizify (v1, 2024) | React, Redux Toolkit and Firebase quiz app with Open Trivia questions and a points leaderboard. A TypeScript rebuild with a Node.js, PostgreSQL and Redis backend is in progress. | [Live](https://quizify-your-learning.vercel.app/) · [Code](https://github.com/karan2oo3/quizify) |
+| Quizify (v1, 2024) | React and Firebase quiz app with Open Trivia questions and a points leaderboard. Its Firebase database has since been deactivated, so the live site shows only the home page. A TypeScript rebuild with a Node.js, PostgreSQL and Redis backend is in progress. | [Live](https://quizify-your-learning.vercel.app/) · [Code](https://github.com/karan2oo3/quizify) |
 
 ## Stack
 
