@@ -17,8 +17,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,redux,vite,nodejs,express,postgres,prisma,redis,docker&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,redux,vite,nodejs,express,postgres,prisma,redis,docker&theme=dark" alt="TypeScript, React, Next.js, Redux, Vite, Node.js, Express, PostgreSQL, Prisma, Redis, Docker" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,redux,vite,nodejs,express,postgres,redis,docker&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,redux,vite,nodejs,express,postgres,redis,docker&theme=dark" alt="TypeScript, React, Next.js, Redux, Vite, Node.js, Express, PostgreSQL, Redis, Docker" />
   </picture>
 </p>
 
