@@ -40,6 +40,17 @@
       <p><b>Status:</b> the Firebase database has been deactivated, so the <a href="https://quizify-your-learning.vercel.app/">live site</a> shows only the home page. A TypeScript rebuild with a Node.js, PostgreSQL and Redis backend is in progress.</p>
     </td>
   </tr>
+  <tr>
+    <td width="45%">
+      <a href="https://github.com/karan2oo3/sorting-algorithms-visualizer"><img src="assets/sorting-visualizer.png" alt="Sorting Algorithms Visualizer running six algorithms side by side" /></a>
+    </td>
+    <td>
+      <h4><a href="https://github.com/karan2oo3/sorting-algorithms-visualizer">Sorting Algorithms Visualizer</a> <sub>2023</sub></h4>
+      <p>Steps through Bubble, Selection, Insertion, Heap, Merge and Quick sort, alone or side by side, counting swaps and comparisons.</p>
+      <p><b>Stack:</b> React, Vite, zustand, styled-components, Material UI. Algorithms run as async generators so playback can pause and resume.</p>
+      <p><b>Status:</b> code is public. A TypeScript version with tests and a live demo is in progress.</p>
+    </td>
+  </tr>
 </table>
 
 ---
