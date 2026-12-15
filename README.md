@@ -26,11 +26,11 @@
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js&theme=dark" height="32" alt="" /> TypeScript, JavaScript |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js&theme=dark" height="32" alt="" /> TypeScript, JavaScript, SQL |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite&theme=dark" height="32" alt="" /> React, Next.js, Redux Toolkit, Vite, Tailwind CSS, Material UI |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="32" alt="" /> Node.js, Express, Socket.IO, REST APIs, Stripe |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" height="32" alt="" /> PostgreSQL, Redis |
-| **Tooling** | <img src="https://skillicons.dev/icons?i=docker,git,githubactions&theme=dark" height="32" alt="" /> Docker, Git, GitHub Actions, Vitest |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" height="32" alt="" /> PostgreSQL, Redis, Firebase Realtime Database |
+| **Tooling** | <img src="https://skillicons.dev/icons?i=docker,git,githubactions&theme=dark" height="32" alt="" /> Docker, Turborepo, Git, GitHub Actions, Vitest |
 
 ---
 
@@ -40,7 +40,7 @@
   <tr>
     <td>
       <h4><a href="https://github.com/karan2oo3/quizify-v2">Quizify v2</a></h4>
-      <p>A TypeScript rebuild of Quizify where the server scores every answer and a Redis sorted set ranks players on a live leaderboard.</p>
+      <p>A TypeScript rebuild of Quizify designed so the server, not the browser, scores every answer and a Redis sorted set ranks players on a live leaderboard.</p>
       <p><b>Stack:</b> Express 5, PostgreSQL, Redis, Socket.IO, React 18, Vitest, Docker Compose, GitHub Actions</p>
       <p>
         ✅ Monorepo, health checks and CI against real Postgres and Redis<br />
@@ -52,29 +52,30 @@
   </tr>
 </table>
 
-### 📦 Earlier work
+### 📦 Projects
 
 <table>
-  <tr>
-    <td width="45%">
-      <a href="https://github.com/karan2oo3/quizify"><img src="assets/quizify-v1.png" alt="Quizify v1 home page" /></a>
-    </td>
-    <td>
-      <h4><a href="https://github.com/karan2oo3/quizify">Quizify</a> <sub>v1 · 2024</sub></h4>
-      <p>Quiz app with Open Trivia questions, accounts and a points leaderboard.</p>
-      <p><b>Stack:</b> React, React Router, Firebase Auth and Realtime Database</p>
-      <p><b>Status:</b> the Firebase database has been deactivated, so the <a href="https://quizify-your-learning.vercel.app/">live site</a> shows only the home page. Its known limits (client-side scoring, no tests) are what v2 fixes.</p>
-    </td>
-  </tr>
   <tr>
     <td width="45%">
       <a href="https://sorting-algorithms-visualizer-phi.vercel.app"><img src="assets/sorting-visualizer.png" alt="Sorting Algorithms Visualizer running six algorithms side by side" /></a>
     </td>
     <td>
-      <h4><a href="https://github.com/karan2oo3/sorting-algorithms-visualizer">Sorting Algorithms Visualizer</a> <sub>2023</sub></h4>
+      <h4><a href="https://github.com/karan2oo3/sorting-algorithms-visualizer">Sorting Algorithms Visualizer</a> <sub>2023 · redesigned 2026</sub></h4>
       <p>Steps through Bubble, Selection, Insertion, Heap, Merge and Quick sort, alone or side by side, counting swaps and comparisons.</p>
       <p><b>Stack:</b> React, Vite, zustand, styled-components, Material UI. Algorithms run as async generators so playback can pause and resume.</p>
-      <p><b>Status:</b> <a href="https://sorting-algorithms-visualizer-phi.vercel.app">live demo</a>. A TypeScript version with tests is in progress.</p>
+      <p><b>Measured:</b> with up to 24 bars per sort and a 4× CPU slowdown, at least 99.7% of frames finish within 16.7 ms (60 FPS). See the <a href="https://github.com/karan2oo3/sorting-algorithms-visualizer/blob/main/docs/PERFORMANCE.md">method and limits</a>.</p>
+      <p><a href="https://sorting-algorithms-visualizer-phi.vercel.app"><b>Live demo</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="45%">
+      <a href="https://github.com/karan2oo3/quizify"><img src="assets/quizify-v1.png" alt="Quizify v1 home page" /></a>
+    </td>
+    <td>
+      <h4><a href="https://github.com/karan2oo3/quizify">Quizify</a> <sub>v1 · 2024 · archived</sub></h4>
+      <p>Quiz app with Open Trivia questions, accounts and a points leaderboard.</p>
+      <p><b>Stack:</b> React, React Router, Firebase Auth and Realtime Database</p>
+      <p><b>Status:</b> archived. Its Firebase database is offline, so sign-up and quizzes no longer work on the <a href="https://quizify-your-learning.vercel.app/">old site</a>. v2 is being built to fix its known limits: client-side scoring and no tests.</p>
     </td>
   </tr>
 </table>
