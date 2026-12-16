@@ -14,7 +14,8 @@ Software engineer in Bangalore, working in TypeScript, React and Node.js.
 ### 🧭 What I do
 
 - **Checkout and payments:** Node.js APIs for multi-step checkout, and Stripe webhooks that are safe to retry.
-- **Web interfaces:** internal review tools in React and Next.js, and responsive client websites.
+- **Client-specific features:** custom TypeScript and React work for individual clients across live products.
+- **Internal tools:** admin and review screens in React and Next.js.
 - **Right now:** building [Quizify v2](https://github.com/karan2oo3/quizify-v2), a quiz app with server-side scoring.
 
 ---
@@ -23,31 +24,25 @@ Software engineer in Bangalore, working in TypeScript, React and Node.js.
 
 <table align="center">
   <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="" /><br /><sub>TypeScript</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="" /><br /><sub>JavaScript</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="" /><br /><sub>React</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="44" height="44" alt="" /><br /><sub>Next.js</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=redux&theme=dark" width="44" height="44" alt="" /><br /><sub>Redux Toolkit</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" height="44" alt="" /><br /><sub>Tailwind CSS</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=materialui&theme=dark" width="44" height="44" alt="" /><br /><sub>Material UI</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="" /><br /><sub>TypeScript</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="" /><br /><sub>JavaScript</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="" /><br /><sub>React</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="44" height="44" alt="" /><br /><sub>Next.js</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=redux&theme=dark" width="44" height="44" alt="" /><br /><sub>Redux Toolkit</sub></td>
   </tr>
   <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="" /><br /><sub>Node.js</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="44" height="44" alt="" /><br /><sub>Express</sub></td>
-    <td align="center" width="110"><img src="assets/icons/socketdotio.svg" width="44" height="44" alt="" /><br /><sub>Socket.IO</sub></td>
-    <td align="center" width="110"><img src="assets/icons/stripe.svg" width="44" height="44" alt="" /><br /><sub>Stripe</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt="" /><br /><sub>PostgreSQL</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="44" height="44" alt="" /><br /><sub>Redis</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="44" height="44" alt="" /><br /><sub>Firebase</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="" /><br /><sub>Node.js</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt="" /><br /><sub>PostgreSQL</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="44" height="44" alt="" /><br /><sub>Redis</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="44" height="44" alt="" /><br /><sub>Firebase</sub></td>
+    <td align="center" width="150"><img src="assets/icons/stripe.svg" width="44" height="44" alt="" /><br /><sub>Stripe</sub></td>
   </tr>
   <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="" /><br /><sub>Docker</sub></td>
-    <td align="center" width="110"><img src="assets/icons/turborepo.svg" width="44" height="44" alt="" /><br /><sub>Turborepo</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="" /><br /><sub>Git</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="44" height="44" alt="" /><br /><sub>GitHub Actions</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="44" height="44" alt="" /><br /><sub>Vite</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vitest&theme=dark" width="44" height="44" alt="" /><br /><sub>Vitest</sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="44" height="44" alt="" /><br /><sub>Figma</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" height="44" alt="" /><br /><sub>Tailwind CSS</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="44" height="44" alt="" /><br /><sub>Vite</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="" /><br /><sub>Docker</sub></td>
+    <td align="center" width="150"><img src="assets/icons/turborepo.svg" width="44" height="44" alt="" /><br /><sub>Turborepo</sub></td>
+    <td align="center" width="150"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="44" height="44" alt="" /><br /><sub>Figma</sub></td>
   </tr>
 </table>
 
