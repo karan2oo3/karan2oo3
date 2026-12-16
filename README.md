@@ -5,7 +5,7 @@
 I build checkout and payment systems at work, and full-stack web apps on my own time.<br />
 Software engineer in Bangalore, working in TypeScript, React and Node.js.
 
-[LinkedIn](https://www.linkedin.com/in/karankumar2003) · [Sorting visualizer demo](https://sorting-algorithms-visualizer-phi.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/karankumar2003)
 
 </div>
 
@@ -93,15 +93,3 @@ Software engineer in Bangalore, working in TypeScript, React and Node.js.
     </td>
   </tr>
 </table>
-
----
-
-### 💼 About my work
-
-Most of my 2026 work is in private company repositories, so this contribution graph is not the full picture.
-
-<div align="center">
-
-<sub>Reach me on <a href="https://www.linkedin.com/in/karankumar2003">LinkedIn</a>.</sub>
-
-</div>
