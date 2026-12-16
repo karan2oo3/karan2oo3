@@ -2,35 +2,54 @@
 
 # Hi, I'm Karan Kumar 👋
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=640&lines=Full-stack+engineer+in+Bangalore;TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;Checkout+and+payments+at+work%2C+side+projects+in+public" alt="Full-stack engineer in Bangalore. TypeScript, React, Next.js, Node.js." />
+I build checkout and payment systems at work, and full-stack web apps on my own time.<br />
+Software engineer in Bangalore, working in TypeScript, React and Node.js.
 
-<p>
-  <a href="https://www.linkedin.com/in/karankumar2003"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Bangalore-2F81F7?style=flat-square" alt="Based in Bangalore" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/karankumar2003) · [Sorting visualizer demo](https://sorting-algorithms-visualizer-phi.vercel.app)
 
 </div>
 
 ---
 
-### 🧭 What I focus on
+### 🧭 What I do
 
-- **Server-side correctness:** prices, scores and state changes are decided by the API, never trusted from the browser.
-- **Multi-step flows as state machines:** explicit states and transitions, each one tested.
-- **Payments that survive retries:** idempotent webhook handling, so a duplicate event never charges or credits twice.
-- **Small, reviewed changes:** typed end to end, tested, and shipped through CI.
+- **Checkout and payments:** Node.js APIs for multi-step checkout, and Stripe webhooks that are safe to retry.
+- **Web interfaces:** internal review tools in React and Next.js, and responsive client websites.
+- **Right now:** building [Quizify v2](https://github.com/karan2oo3/quizify-v2), a quiz app with server-side scoring.
 
 ---
 
 ### 🛠️ What I work with
 
-| Area | Tools |
-| --- | --- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js&theme=dark" height="32" alt="" /> TypeScript, JavaScript, SQL |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,vite&theme=dark" height="32" alt="" /> React, Next.js, Redux Toolkit, Vite, Tailwind CSS, Material UI |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="32" alt="" /> Node.js, Express, Socket.IO, REST APIs, Stripe |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgres,redis&theme=dark" height="32" alt="" /> PostgreSQL, Redis, Firebase Realtime Database |
-| **Tooling** | <img src="https://skillicons.dev/icons?i=docker,git,githubactions&theme=dark" height="32" alt="" /> Docker, Turborepo, Git, GitHub Actions, Vitest |
+<table align="center">
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt="" /><br /><sub>TypeScript</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt="" /><br /><sub>JavaScript</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt="" /><br /><sub>React</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="44" height="44" alt="" /><br /><sub>Next.js</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=redux&theme=dark" width="44" height="44" alt="" /><br /><sub>Redux Toolkit</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="44" height="44" alt="" /><br /><sub>Tailwind CSS</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=materialui&theme=dark" width="44" height="44" alt="" /><br /><sub>Material UI</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt="" /><br /><sub>Node.js</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="44" height="44" alt="" /><br /><sub>Express</sub></td>
+    <td align="center" width="110"><img src="assets/icons/socketdotio.svg" width="44" height="44" alt="" /><br /><sub>Socket.IO</sub></td>
+    <td align="center" width="110"><img src="assets/icons/stripe.svg" width="44" height="44" alt="" /><br /><sub>Stripe</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt="" /><br /><sub>PostgreSQL</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="44" height="44" alt="" /><br /><sub>Redis</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" width="44" height="44" alt="" /><br /><sub>Firebase</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt="" /><br /><sub>Docker</sub></td>
+    <td align="center" width="110"><img src="assets/icons/turborepo.svg" width="44" height="44" alt="" /><br /><sub>Turborepo</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="44" height="44" alt="" /><br /><sub>Git</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="44" height="44" alt="" /><br /><sub>GitHub Actions</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="44" height="44" alt="" /><br /><sub>Vite</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vitest&theme=dark" width="44" height="44" alt="" /><br /><sub>Vitest</sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=figma&theme=dark" width="44" height="44" alt="" /><br /><sub>Figma</sub></td>
+  </tr>
+</table>
 
 ---
 
