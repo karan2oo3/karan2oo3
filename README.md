@@ -2,7 +2,7 @@
 
 Software engineer in Bangalore. I build checkout and payment systems at work, and full-stack web apps in TypeScript, React and Node.js on my own time.
 
-[LinkedIn](https://www.linkedin.com/in/karankumar2003) · [Quizify v2 (live)](https://quizify-v2.vercel.app) · [Sorting Visualizer (live)](https://sorting-algorithms-visualizer-phi.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/karankumar2003) · [Email](mailto:karankr.work@gmail.com) · [Resume (PDF)](assets/Karan-Kumar-Resume.pdf) · [Quizify v2 (live)](https://quizify-v2.vercel.app) · [Sorting Visualizer (live)](https://sorting-algorithms-visualizer-phi.vercel.app)
 
 ## Projects
 
